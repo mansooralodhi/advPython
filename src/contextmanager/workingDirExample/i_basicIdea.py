@@ -13,7 +13,6 @@ Problem:
 # os.getcwd -> get current working directory
 
 cwd = os.getcwd()
-print(os.getcwd())
 
 os.chdir('sampleDir1')
 

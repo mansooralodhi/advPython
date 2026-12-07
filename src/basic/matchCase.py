@@ -14,6 +14,5 @@ def checkDtype(obj):
         # case int(obj) or float(obj):
         #     print("A number")
 
-
 checkDtype(42.0)
 checkDtype('man')

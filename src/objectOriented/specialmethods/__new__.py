@@ -16,7 +16,8 @@ print('*' * 35)
 
 class EvenInteger(int):
     def __new__(cls, val):
-        if val % 2 == 0: val = val + 1
+        if val % 2 == 0:
+            val= val + 1
         return super().__new__(cls, val)
 
 

@@ -17,7 +17,6 @@ class Rabbit:
             self.Age = None
         return self.Age
 
-
     @age.setter
     def age(self, value):
         self.Age = value

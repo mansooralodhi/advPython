@@ -22,28 +22,6 @@ This repository is designed as a hands-on reference for exploring Python beyond 
 | **Templates** | Jinja template generation, variables, loops, and includes |
 | **Additional Utilities** | Regular expressions, circular imports, and third-party library examples |
 
-## Repository Structure
-
-```text
-advPython/
-|-- src/
-|   |-- basic/
-|   |-- circularImports/
-|   |-- concurrency/
-|   |-- containers/
-|   |-- contextmanager/
-|   |-- decorators/
-|   |-- functionTools/
-|   |-- jinjaTemplates/
-|   |-- logger/
-|   |-- objectOriented/
-|   |-- regex/
-|   |-- testLibs/
-|   `-- typeHint/
-`-- README.md
-```
-
-The object-oriented examples include Jupyter notebooks for dataclasses and variable scope, alongside standalone Python scripts.
 
 ## Requirements
 

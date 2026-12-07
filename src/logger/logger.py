@@ -16,6 +16,7 @@ For further use-case visit ./userLogger.py
 """
 from datetime import datetime
 from typing import Literal
+
 class Logger(object):
 
 	_errors : str = []
