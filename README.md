@@ -1,4 +1,4 @@
-# Advanced Python Examples
+# PyCraft: Advanced Python Examples
 
 A practical collection of Python examples covering advanced language features, object-oriented programming, typing, concurrency, decorators, templates, and common developer utilities.
 
@@ -49,8 +49,8 @@ python -m pip install numpy jinja2 absl-py
 Clone the repository and enter the project directory:
 
 ```powershell
-git clone https://github.com/mansooralodhi/advPython.git
-cd advPython
+git clone https://github.com/mansooralodhi/pycraft.git
+cd pycraft
 ```
 
 Run a standalone example from the repository root:
